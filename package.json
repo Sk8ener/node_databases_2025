@@ -1,0 +1,33 @@
+{
+  "name": "04_node_mysql_turso",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión a bases de datos",
+  "keywords": [
+    "Node",
+    "MySQL",
+    "SQlite"
+  ],
+  "homepage": "https://github.com/Sk8ener/node_databases_2025#readme",
+  "bugs": {
+    "url": "https://github.com/Sk8ener/node_databases_2025/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sk8ener/node_databases_2025.git"
+  },
+  "license": "ISC",
+  "author": "Rene",
+  "type": "module",
+  "main": "src/js",
+  "scripts": {
+    "start": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.15.15",
+    "express": "^5.1.0",
+    "mysql2": "^3.15.3"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
